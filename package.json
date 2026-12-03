@@ -22,7 +22,6 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
-    "prepare": "lefthook install",
     "prepack": "pnpm build",
     "fmt": "oxfmt --write .",
     "fmt:check": "oxfmt --check .",
