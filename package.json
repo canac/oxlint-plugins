@@ -21,12 +21,12 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
+    "build": "tsc --project tsconfig.build.json",
     "prepack": "pnpm build",
     "fmt": "oxfmt --write .",
     "fmt:check": "oxfmt --check .",
     "lint": "oxlint",
-    "typecheck": "tsc --noEmit",
+    "types:check": "tsc --noEmit",
     "test": "vitest run"
   },
   "dependencies": {
