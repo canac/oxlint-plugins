@@ -66,7 +66,7 @@ const rule: Rule = {
       if (node.generator || !node.body) {
         return;
       }
-      const parent = node.parent;
+      const { parent } = node;
       if (parent.type === "MethodDefinition") {
         return;
       }
